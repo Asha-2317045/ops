@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form action="submit_form.php" method="post" enctype="multipart/form-data">
+        <!-- Name -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <!-- Hidden Account Number -->
+        <input type="hidden" name="account_no" value="1234567890">
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <!-- Date of Joining -->
+        <label for="doj">Date of Joining:</label>
+        <input type="date" id="doj" name="doj"><br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Image Upload -->
+        <label for="image">Upload Profile Image:</label>
+        <input type="file" id="image" name="image" accept="image/*"><br><br>
+
+        <!-- Display -->
+        <label for="display">Display Name:</label>
+        <input type="text" id="display" name="display"><br><br>
+
+        <!-- Display URL -->
+        <label for="display_url">Display URL:</label>
+        <input type="url" id="display_url" name="display_url"><br><br>
+
+        <!-- Interests (Multiple Choice) -->
+        <label>Interests:</label><br>
+        <input type="checkbox" name="interests[]" value="Sports"> Sports
+        <input type="checkbox" name="interests[]" value="Music"> Music
+        <input type="checkbox" name="interests[]" value="Reading"> Reading
+        <input type="checkbox" name="interests[]" value="Traveling"> Traveling<br><br>
+
+        <!-- Department (Dropdown) -->
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+            <option value="HR">HR</option>
+            <option value="IT">IT</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Finance">Finance</option>
+        </select><br><br>
+
+        <!-- Age (Range) -->
+        <label for="age">Age (18-60):</label>
+        <input type="number" id="age" name="age" min="18" max="60" required><br><br>
+
+        <!-- Marital Status (Radio Button) -->
+        <label>Marital Status:</label><br>
+        <input type="radio" name="marital_status" value="Single"> Single
+        <input type="radio" name="marital_status" value="Married"> Married
+        <input type="radio" name="marital_status" value="Divorced"> Divorced<br><br>
+
+        <!-- Address (Textarea) -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="30" required></textarea><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
